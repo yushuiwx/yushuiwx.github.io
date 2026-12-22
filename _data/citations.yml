@@ -1,9 +1,9 @@
 metadata:
-  last_checked: '2026-09-07T05:43:56Z'
-  last_updated: '2026-09-07'
+  last_checked: '2026-12-22T05:34:22Z'
+  last_updated: '2026-12-22'
 papers:
   H6v9t9kAAAAJ:-f6ydRqryjwC:
-    citations: 2
+    citations: 9
     title: 'The Era of Agentic Organization: Learning to Organize with Language Models'
     year: '2025'
   H6v9t9kAAAAJ:3fE2CSJIrl8C:
@@ -11,11 +11,11 @@ papers:
     title: An efficient transformer for demosaicing via compressed multi-branch attention mechanism
     year: '2024'
   H6v9t9kAAAAJ:4DMP91E08xMC:
-    citations: 24
+    citations: 26
     title: Boosting text-to-video generative model with mllms feedback
     year: '2024'
   H6v9t9kAAAAJ:4TOpqqG69KYC:
-    citations: 7
+    citations: 8
     title: Unsupervised video moment retrieval with knowledge-based pseudo-supervision construction
     year: '2025'
   H6v9t9kAAAAJ:7PzlFSSx8tAC:
@@ -23,7 +23,7 @@ papers:
     title: 'Mh-moe: Multi-head mixture-of-experts'
     year: '2024'
   H6v9t9kAAAAJ:9ZlFYXVOiuMC:
-    citations: 60
+    citations: 78
     title: Think only when you need with large hybrid-reasoning models
     year: '2026'
   H6v9t9kAAAAJ:IWHjjKOFINEC:
@@ -35,7 +35,7 @@ papers:
     title: Reducing 0s bias in video moment retrieval with a circular competence-based captioner
     year: '2023'
   H6v9t9kAAAAJ:L8Ckcad2t8MC:
-    citations: 109
+    citations: 133
     title: Geometric-mean policy optimization
     year: '2026'
   H6v9t9kAAAAJ:LkGwnXOMwfcC:
@@ -43,7 +43,7 @@ papers:
     title: 'Mipi 2022 challenge on quad-bayer re-mosaic: Dataset and report'
     year: '2022'
   H6v9t9kAAAAJ:M3ejUd6NZC8C:
-    citations: 7
+    citations: 8
     title: Textual aesthetics in large language models
     year: '2025'
   H6v9t9kAAAAJ:MXK_kJrjxJIC:
@@ -51,7 +51,7 @@ papers:
     title: 'The heterophilic snowflake hypothesis: Training and empowering gnns for heterophilic graphs'
     year: '2024'
   H6v9t9kAAAAJ:QIV2ME_5wuYC:
-    citations: 70
+    citations: 82
     title: Reward reasoning models
     year: '2026'
   H6v9t9kAAAAJ:Se3iqnhoufwC:
@@ -59,11 +59,11 @@ papers:
     title: 'Mipi 2023 challenge on rgbw remosaic: Methods and results'
     year: '2023'
   H6v9t9kAAAAJ:TFP_iSt0sucC:
-    citations: 1
+    citations: 4
     title: 'SlideSparse: Fast and Flexible (2N-2): 2N Structured Sparsity'
     year: '2026'
   H6v9t9kAAAAJ:Tyk-4Ss8FVUC:
-    citations: 6
+    citations: 7
     title: Learning to joint remosaic and denoise in quad bayer cfa via universal multi-scale channel attention network
     year: '2022'
   H6v9t9kAAAAJ:W7OEmFMy1HYC:
@@ -71,7 +71,7 @@ papers:
     title: 'Otst: A two-phase framework for joint denoising and remosaicing in rgbw cfa'
     year: '2023'
   H6v9t9kAAAAJ:Wp0gIr-vW9MC:
-    citations: 54
+    citations: 58
     title: Multimodal large language models make text-to-image generative models align better
     year: '2024'
   H6v9t9kAAAAJ:YOwf2qJgpHMC:
@@ -79,35 +79,35 @@ papers:
     title: 'Uncomp: Uncertainty-aware long-context compressor for efficient large language model inference'
     year: '2024'
   H6v9t9kAAAAJ:ZeXyd9-uunAC:
-    citations: 19
+    citations: 31
     title: 'Viscodex: Unified multimodal code generation via merging vision and coding models'
     year: '2026'
   H6v9t9kAAAAJ:Zph67rFs4hoC:
-    citations: 392
+    citations: 472
     title: Mixture of lora experts
     year: '2024'
   H6v9t9kAAAAJ:_FxGoFyzp5QC:
-    citations: 46
+    citations: 52
     title: 'Learned smartphone isp on mobile gpus with deep learning, mobile ai & aim 2022 challenge: report'
     year: '2022'
   H6v9t9kAAAAJ:_kc_bZDykSQC:
-    citations: 28
+    citations: 31
     title: 'Uncertaintyrag: Span-level uncertainty enhanced long-context modeling for retrieval-augmented generation'
     year: '2024'
   H6v9t9kAAAAJ:bEWYMUwI8FkC:
-    citations: 0
+    citations: 5
     title: 'Sparse-BitNet: 1.58-bit LLMs are Naturally Friendly to Semi-Structured Sparsity'
     year: '2026'
   H6v9t9kAAAAJ:d1gkVwhDpl0C:
-    citations: 53
+    citations: 60
     title: Prompt-based zero-shot video moment retrieval
     year: '2022'
   H6v9t9kAAAAJ:dhFuZR0502QC:
-    citations: 30
+    citations: 41
     title: On-policy rl with optimal reward baseline
     year: '2025'
   H6v9t9kAAAAJ:hC7cP41nSMkC:
-    citations: 0
+    citations: 5
     title: Towards Stable and Effective Reinforcement Learning for Mixture-of-Experts
     year: '2026'
   H6v9t9kAAAAJ:hFOr9nPyWt4C:
@@ -115,15 +115,15 @@ papers:
     title: Rethinking dpo-style diffusion aligning frameworks
     year: '2025'
   H6v9t9kAAAAJ:hqOjcs7Dif8C:
-    citations: 32
+    citations: 39
     title: Progressive reinforcement learning for video summarization
     year: '2024'
   H6v9t9kAAAAJ:iH-uZ7U-co4C:
-    citations: 112
+    citations: 193
     title: On-policy context distillation for language models
     year: '2026'
   H6v9t9kAAAAJ:isC4tDSrTZIC:
-    citations: 19
+    citations: 30
     title: Online experiential learning for language models
     year: '2026'
   H6v9t9kAAAAJ:kNdYIx-mwKoC:
@@ -131,22 +131,22 @@ papers:
     title: Routing evidence for unseen actions in video moment retrieval
     year: '2024'
   H6v9t9kAAAAJ:k_IJM867U9cC:
-    citations: 52
+    citations: 76
     title: Multi-head mixture-of-experts
     year: '2024'
   H6v9t9kAAAAJ:mB3voiENLucC:
-    citations: 39
+    citations: 69
     title: Black-box on-policy distillation of large language models
     year: '2025'
   H6v9t9kAAAAJ:qUcmZB5y_30C:
-    citations: 6
+    citations: 10
     title: Bitnet distillation
     year: '2025'
   H6v9t9kAAAAJ:roLk4NBRz8UC:
-    citations: 3
+    citations: 4
     title: Joint demosaicing and denoising with gradient guidance in quad Bayer CFA
     year: '2023'
   H6v9t9kAAAAJ:ufrVoPGSRksC:
-    citations: 72
+    citations: 75
     title: NTIRE 2022 spectral demosaicing challenge and data set
     year: '2022'

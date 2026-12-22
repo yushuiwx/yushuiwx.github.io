@@ -12,7 +12,7 @@ document.addEventListener("click", (event) => {
   trigger.setAttribute("aria-expanded", String(isOpening));
 });
 
-const topConferenceAbbreviations = new Set(["ACL", "ACM MM", "EMNLP", "ICCV", "ICLR", "IROS", "KDD", "NeurIPS"]);
+const topConferenceAbbreviations = new Set(["ACL", "ACM MM", "EMNLP", "EMNLP Findings", "ICCV", "ICLR", "ICML", "IROS", "KDD", "NeurIPS"]);
 
 document.querySelectorAll(".publications .row").forEach((publication) => {
   const abbreviation = publication.querySelector(".abbr abbr")?.textContent.trim();
